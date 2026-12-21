@@ -2,7 +2,6 @@
 Group: WHATWG
 H1: Quirks Mode
 Shortname: quirks
-Text Macro: TWITTER quirksstandard
 Text Macro: LATESTRD 2025-08
 Abstract: Quirks Mode defines quirks in CSS and Selectors that are necessary to support for Web browsers for compatibility with the Web.
 Translation: zh-Hans https://htmlspecs.com/quirks/
@@ -55,13 +54,14 @@ spec:selectors-4;
     type:selector; text::hover
     type:dfn; text:type selector
 spec:css-page-floats-3
-    type:value; text:none
+    type:value; for:float; text:none
 spec:css-backgrounds-3
     type:property; text:border-top-width
     type:property; text:border-bottom-width
     type:property; text:border-right-width
     type:property; text:border-left-width
     type:property; text:border-style
+    type:value; for:border-style; text:none
 spec:css-box-4
     type:property; text:padding-top
     type:property; text:padding-bottom
